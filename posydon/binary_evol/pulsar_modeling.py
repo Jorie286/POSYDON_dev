@@ -7,7 +7,7 @@ This class contains all functions and parameters for pulsar evolution, e.g. NS s
 __authors__ = [
     "Camille Liotine <cliotine@u.northwestern.edu>",
     "Abhishek Chattaraj <a.chattaraj@ufl.edu>",
-    "Jorie McDermott <mcdermott.286@buckeyemail.osu.edu"
+    "Jorie McDermott <mcdermott.286@buckeyemail.osu.edu>"
 ]
 
 import numpy as np
@@ -354,7 +354,7 @@ class Pulsar:
         #J_f = J_i + delta_J
 
         # calculate the rate of change of angular momentum using Vdiff
-        Vdiff = self.Vdiff_fnct(R_mag) # units of Hz
+        V_diff = self.Vdiff_fnct(R_mag) # units of Hz
         J_dot = efficiency * V_diff * (R_mag**2) * ((Mdot_acc*const.Msun)/const.secyer)
         J_f = J_i + J_dot
 
